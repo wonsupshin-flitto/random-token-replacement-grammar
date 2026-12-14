@@ -1,0 +1,6 @@
+torch==2.7.0
+numpy
+sentencepiece
+matplotlib
+transformers==4.51.3
+huggingface_hub
