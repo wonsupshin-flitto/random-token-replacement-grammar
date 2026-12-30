@@ -41,7 +41,7 @@ For a given seed, all conditions start from the same initial weights and see the
 ## Reproducing the paper
 
 1. **Data.** `examples/prepare_data.sh` builds the 16k tokenizer and the token bins for BabyLM Strict-Small and BabyLM Strict, and the Markov chains.
-2. **Training.** `examples/train_babylm.sh` and `examples/train_markov.sh` list the commands for every size, condition and seed. Hyperparameters follow Table 4 of the paper.
+2. **Training.** `examples/train_babylm.sh` and `examples/train_markov.sh` list the commands for every size, condition and seed. Hyperparameters follow Table 3 of the paper.
 3. **Evaluation.** `src/eval_babylm.sh` converts a checkpoint to the Hugging Face format and runs the BabyLM pipeline. `src/run_bench.sh` scores Zorro and FreqBLiMP.
 4. **Analysis.** Each script in `analysis/` states in its header which table or figure it produces and what it reads. The scripts expect run directories named `b_babylm10m_16k_{size}{condition}_s{seed}`, where `{size}` is empty for 287M, and the evaluation outputs under `<run>/babylm/results/`.
 5. **Figures.** `python figures/make_figures.py`, `python figures/fig_trajectory.py` and `python figures/make_tables.py` redraw Figures 1 to 3 and the appendix score table from `aggregates/` without a GPU.
